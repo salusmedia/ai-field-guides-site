@@ -1,0 +1,16 @@
+# AI 工程实战社 — 6 册中英双语离线实战手册
+
+> 6 册 100% 纯本地离线中英双语互动 HTML 实战手册，覆盖 AI 应用工程、Agent 安全与评测、企业级 RAG、成本控制与模型路由、产品经理工作流及一人工作室自动化。小星火平台早鸟 ¥29（常规价 ¥49），一次性买断，无续费。
+
+## 目录与机器可读入口
+- [目录首页](https://YOUR_DOMAIN_HERE/zh/index.html): 6 册手册总览与常见问题
+- [JSON 目录](https://YOUR_DOMAIN_HERE/zh/catalog.json): 结构化商品目录数据
+- [小星火创作者主页](https://xiaostarfire.com/creators/ai-field-guides/): 国内正版商店总入口
+
+## 6 册实战手册（详情页 + Markdown + 购买链接）
+- [传统软件开发转 AI 应用工程师：30 天实战互动手册](https://YOUR_DOMAIN_HERE/zh/products/ai-engineer-30day.md): 早鸟 ¥29 / 常规价 ¥49 · [HTML 详情页](https://YOUR_DOMAIN_HERE/zh/products/ai-engineer-30day.html) · [小星火购买](https://xiaostarfire.com/creators/ai-field-guides/products/ai-engineer-30day-bilingual/)
+- [AI Agent 安全与评测实战手册（生产落地版）](https://YOUR_DOMAIN_HERE/zh/products/agent-security-evals.md): 早鸟 ¥29 / 常规价 ¥49 · [HTML 详情页](https://YOUR_DOMAIN_HERE/zh/products/agent-security-evals.html) · [小星火购买](https://xiaostarfire.com/creators/ai-field-guides/products/ai-agent-5/)
+- [企业级 RAG 与搜索架构实战手册（生产落地版）](https://YOUR_DOMAIN_HERE/zh/products/rag-search-architecture.md): 早鸟 ¥29 / 常规价 ¥49 · [HTML 详情页](https://YOUR_DOMAIN_HERE/zh/products/rag-search-architecture.html) · [小星火购买](https://xiaostarfire.com/creators/ai-field-guides/products/rag/)
+- [AI 成本控制与模型路由实战套件（生产落地版）](https://YOUR_DOMAIN_HERE/zh/products/ai-cost-control-routing.md): 早鸟 ¥29 / 常规价 ¥49 · [HTML 详情页](https://YOUR_DOMAIN_HERE/zh/products/ai-cost-control-routing.html) · [小星火购买](https://xiaostarfire.com/creators/ai-field-guides/products/ai-5/)
+- [产品经理与非技术人员 AI 工作流实战手册](https://YOUR_DOMAIN_HERE/zh/products/pm-ai-workflows.md): 早鸟 ¥29 / 常规价 ¥49 · [HTML 详情页](https://YOUR_DOMAIN_HERE/zh/products/pm-ai-workflows.html) · [小星火购买](https://xiaostarfire.com/creators/ai-field-guides/products/pm-ai-workflows-bilingual/)
+- [一人/微型工作室 AI 自动化实战手册](https://YOUR_DOMAIN_HERE/zh/products/tiny-studio-automation.md): 早鸟 ¥29 / 常规价 ¥49 · [HTML 详情页](https://YOUR_DOMAIN_HERE/zh/products/tiny-studio-automation.html) · [小星火购买](https://xiaostarfire.com/creators/ai-field-guides/products/tiny-studio-automation-playbook/)

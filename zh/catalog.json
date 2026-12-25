@@ -1,0 +1,326 @@
+{
+  "series": "AI 工程实战社 — 6 册中英双语离线实战手册",
+  "language": "zh-CN",
+  "updated_at": "2026-12-24",
+  "count": 6,
+  "hub_url": "https://xiaostarfire.com/creators/ai-field-guides/",
+  "products": [
+    {
+      "book_number": 1,
+      "slug": "ai-engineer-30day",
+      "track": "工程师三部曲 · 第 1 册",
+      "title": "传统软件开发转 AI 应用工程师：30 天实战互动手册",
+      "price_early_bird": 29,
+      "price_regular": 49,
+      "currency": "CNY",
+      "billing_type": "one-time",
+      "format": "离线 ZIP（自包含中英双语 HTML5，内置 EN/中文切换与打印导出 PDF）",
+      "archive_name": "AI_Engineer_30Day_Field_Guide_Complete_Bilingual.zip",
+      "archive_size_kb": 116,
+      "chapters": [
+        {
+          "id": "第 1 章",
+          "title": "可靠且成本可控的模型调用",
+          "summary": "Token 与延迟预算、支持缓存命中率调节的 30 天成本模拟器、3 模式故障兜底演练（JSON 截断、枚举越界、代码块包裹）、Python 3 有界重试封装与 4 道面试自测。"
+        },
+        {
+          "id": "第 2 章",
+          "title": "评测与回归测试框架",
+          "summary": "黄金数据集构建、确定性校验与模型裁判对比、通过/失败评分门禁实验、提示词 Diff 回归实验室、Python 3 评测运行器与 4 道面试自测。"
+        },
+        {
+          "id": "第 3 章",
+          "title": "减少幻觉的 RAG 检索工程",
+          "summary": "检索问题与生成问题定位、分块大小与重叠率模拟器、BM25 与向量与混合检索对比、引用溯源核验器、Python 3 分块与 BM25 代码与 4 道面试自测。"
+        },
+        {
+          "id": "第 4 章",
+          "title": "工具调用、Agent 与生产护栏",
+          "summary": "风险分级权限策略模拟、间接提示词注入防御实验、步数预算与熔断器计算器、含幂等键的 Python 3 白名单安全调度器与 4 道面试自测。"
+        },
+        {
+          "id": "第 5 章",
+          "title": "作品集项目与面试答辩",
+          "summary": "本地持久化保存进度的 30 天里程碑打卡表、8 项上线就绪评分卡、5 道高频系统设计模拟面试题与答法框架、Python 3 结构化遥测日志与 4 道面试自测。"
+        }
+      ],
+      "audience": [
+        "正在转型 AI 应用工程的后端、全栈与系统工程师",
+        "正在准备应用型 AI 技术面试与系统设计答辩的开发者",
+        "偏好干净标准库模式和离线互动练习的务实派工程师"
+      ],
+      "exclusions": [
+        "想从零推导大模型预训练或数学微调原理的读者",
+        "尚未掌握基础编程与 Python 语法的零基础新手",
+        "只想学习重度第三方框架封装 API 的读者"
+      ],
+      "store_url": "https://xiaostarfire.com/creators/ai-field-guides/products/ai-engineer-30day-bilingual/",
+      "hub_url": "https://xiaostarfire.com/creators/ai-field-guides/",
+      "html_url": "https://YOUR_DOMAIN_HERE/zh/products/ai-engineer-30day.html",
+      "markdown_url": "https://YOUR_DOMAIN_HERE/zh/products/ai-engineer-30day.md"
+    },
+    {
+      "book_number": 2,
+      "slug": "agent-security-evals",
+      "track": "工程师三部曲 · 第 2 册",
+      "title": "AI Agent 安全与评测实战手册（生产落地版）",
+      "price_early_bird": 29,
+      "price_regular": 49,
+      "currency": "CNY",
+      "billing_type": "one-time",
+      "format": "离线 ZIP（自包含中英双语 HTML5，内置 EN/中文切换与打印导出 PDF）",
+      "archive_name": "AI_Agent_Security_Evals_Field_Guide_Complete_Bilingual.zip",
+      "archive_size_kb": 105,
+      "chapters": [
+        {
+          "id": "第 1 章",
+          "title": "威胁建模与提示词注入防御",
+          "summary": "间接注入攻击/防御对比模拟、信任边界矩阵、Python 3 prompt_boundary.py 随机 Nonce 隔离代码与 4 道自测。"
+        },
+        {
+          "id": "第 2 章",
+          "title": "最小权限工具执行与沙箱隔离",
+          "summary": "权限范围与人工审批网关模拟、白名单策略测试（路径穿越 / SQL / HTTP Host）、Python 3 safe_tool_dispatcher.py 与 4 道自测。"
+        },
+        {
+          "id": "第 3 章",
+          "title": "确定性与大模型裁判评测框架",
+          "summary": "黄金数据集与评分标准实验、裁判偏差与校准模拟、Python 3 eval_harness.py CI 运行器与 4 道自测。"
+        },
+        {
+          "id": "第 4 章",
+          "title": "Agent 循环失控、成本治理与熔断器",
+          "summary": "30 天步数预算与 Token 风暴模拟、实时循环检测与熔断器状态机、Python 3 budget_circuit_breaker.py 与 4 道自测。"
+        },
+        {
+          "id": "第 5 章",
+          "title": "上线前红队回归、审计日志与验收",
+          "summary": "本地持久化 8 项上线前安全评分卡、脱敏 JSONL 审计日志构建实验、5 道高频架构评审问答、Python 3 audit_logger.py 与 4 道自测。"
+        }
+      ],
+      "audience": [
+        "正在部署或评审生产级工具调用 Agent 的后端、全栈、AI 应用工程师与技术负责人",
+        "希望上线前建立防御护栏、CI 评测与审计日志规范的工程团队"
+      ],
+      "exclusions": [
+        "寻找攻击性渗透测试或漏洞利用技术的人士",
+        "想研究大模型预训练或 RLHF 数学推导的读者",
+        "尚未掌握基础编程语法的零基础初学者"
+      ],
+      "store_url": "https://xiaostarfire.com/creators/ai-field-guides/products/ai-agent-5/",
+      "hub_url": "https://xiaostarfire.com/creators/ai-field-guides/",
+      "html_url": "https://YOUR_DOMAIN_HERE/zh/products/agent-security-evals.html",
+      "markdown_url": "https://YOUR_DOMAIN_HERE/zh/products/agent-security-evals.md"
+    },
+    {
+      "book_number": 3,
+      "slug": "rag-search-architecture",
+      "track": "工程师三部曲 · 第 3 册",
+      "title": "企业级 RAG 与搜索架构实战手册（生产落地版）",
+      "price_early_bird": 29,
+      "price_regular": 49,
+      "currency": "CNY",
+      "billing_type": "one-time",
+      "format": "离线 ZIP（自包含中英双语 HTML5，内置 EN/中文切换与打印导出 PDF）",
+      "archive_name": "RAG_Search_Architecture_Field_Guide_Complete_Bilingual.zip",
+      "archive_size_kb": 115,
+      "chapters": [
+        {
+          "id": "第 1 章",
+          "title": "文档解析、切块策略与元数据设计",
+          "summary": "表格撕裂与孤立标题复盘、带边界案例的切块/重叠模拟器、structure_aware_chunker.py 与 4 道自测。"
+        },
+        {
+          "id": "第 2 章",
+          "title": "混合检索：BM25 + 向量 + RRF",
+          "summary": "排序融合竞技场、查询改写演练、hybrid_bm25_rrf.py 评分器与 4 道自测。"
+        },
+        {
+          "id": "第 3 章",
+          "title": "两阶段精排、上下文打包与延迟控制",
+          "summary": "Top-K 成本与 SLA 实验、中间位置遗忘 U 型排序模拟、context_packer.py 与 4 道自测。"
+        },
+        {
+          "id": "第 4 章",
+          "title": "引用溯源、事实核验与拒答阈值",
+          "summary": "引用漂移核验器、拒答阈值权衡演练、citation_validator.py 与 4 道自测。"
+        },
+        {
+          "id": "第 5 章",
+          "title": "数据新鲜度、ACL 权限与 RAG 评测",
+          "summary": "多租户 ACL 泄密防御模拟、Recall@K / MRR 计算器、本地清单、5 道面试问答、rag_eval_metrics.py 与 4 道自测。"
+        }
+      ],
+      "audience": [
+        "已经跑通 Demo、正准备把搜索和 RAG 推向真实用户的软件与 AI 应用工程师",
+        "需要排查召回下滑、引用漂移、延迟膨胀或多租户权限边界的技术负责人"
+      ],
+      "exclusions": [
+        "想从零训练 Embedding 向量模型的读者",
+        "尚未掌握基础编程与 Python 语法的零基础初学者"
+      ],
+      "store_url": "https://xiaostarfire.com/creators/ai-field-guides/products/rag/",
+      "hub_url": "https://xiaostarfire.com/creators/ai-field-guides/",
+      "html_url": "https://YOUR_DOMAIN_HERE/zh/products/rag-search-architecture.html",
+      "markdown_url": "https://YOUR_DOMAIN_HERE/zh/products/rag-search-architecture.md"
+    },
+    {
+      "book_number": 4,
+      "slug": "ai-cost-control-routing",
+      "track": "生产成本治理专题",
+      "title": "AI 成本控制与模型路由实战套件（生产落地版）",
+      "price_early_bird": 29,
+      "price_regular": 49,
+      "currency": "CNY",
+      "billing_type": "one-time",
+      "format": "离线 ZIP（自包含中英双语 HTML5，内置 EN/中文切换与打印导出 PDF）",
+      "archive_name": "AI_Cost_Control_Model_Routing_Kit_Complete_Bilingual.zip",
+      "archive_size_kb": 100,
+      "chapters": [
+        {
+          "id": "第 1 章",
+          "title": "Token 经济学、账单拆解与隐性倍增器",
+          "summary": "月度账单结构拆解实验（输入/输出/推理/缓存 Token）、重试放大模拟器、Python 3 token_cost_calculator.py 与 4 道自测。"
+        },
+        {
+          "id": "第 2 章",
+          "title": "分层模型路由与置信度升级策略",
+          "summary": "任务路由矩阵、成本与质量权衡实验、级联回退模拟器、Python 3 tiered_model_router.py 与 4 道自测。"
+        },
+        {
+          "id": "第 3 章",
+          "title": "提示词缓存、上下文压缩与批处理 API",
+          "summary": "缓存命中盈亏平衡计算器、上下文裁剪 Diff 模拟、缓存击穿复盘、Python 3 cache_prefix_builder.py 与 4 道自测。"
+        },
+        {
+          "id": "第 4 章",
+          "title": "预算上限、限流、降级链与熔断开关",
+          "summary": "多租户预算与失控循环熔断模拟、重试退避成本实验、Python 3 cost_guard_breaker.py 与 4 道自测。"
+        },
+        {
+          "id": "第 5 章",
+          "title": "单位经济模型与 FinOps 上线审计",
+          "summary": "本地持久化毛利评分卡、JSONL 成本日志构建器、5 道评审问答、Python 3 finops_cost_logger.py 与 4 道自测。"
+        }
+      ],
+      "audience": [
+        "在线上运行 LLM 功能、API 账单逐渐失控或难以预测的工程师、技术负责人与独立开发者",
+        "需要在放量前建立租户预算上限、提示词缓存与分层模型路由机制的团队"
+      ],
+      "exclusions": [
+        "想研究 GPU 算子优化或预训练数学推导的读者",
+        "尚未掌握基础编程与 Python 语法的零基础初学者"
+      ],
+      "store_url": "https://xiaostarfire.com/creators/ai-field-guides/products/ai-5/",
+      "hub_url": "https://xiaostarfire.com/creators/ai-field-guides/",
+      "html_url": "https://YOUR_DOMAIN_HERE/zh/products/ai-cost-control-routing.html",
+      "markdown_url": "https://YOUR_DOMAIN_HERE/zh/products/ai-cost-control-routing.md"
+    },
+    {
+      "book_number": 5,
+      "slug": "pm-ai-workflows",
+      "track": "产品与非技术提效专题",
+      "title": "产品经理与非技术人员 AI 工作流实战手册",
+      "price_early_bird": 29,
+      "price_regular": 49,
+      "currency": "CNY",
+      "billing_type": "one-time",
+      "format": "离线 ZIP（自包含中英双语 HTML5，内置 EN/中文切换与打印导出 PDF）",
+      "archive_name": "AI_Workflows_PM_NonCoders_Complete_Bilingual.zip",
+      "archive_size_kb": 98,
+      "chapters": [
+        {
+          "id": "第 1 章",
+          "title": "问题定义、PRD 拆解与模糊需求规格化",
+          "summary": "PRD 完整度体检与模糊词探测器、8 道就绪门禁、结构化规格书提示词生成器与 4 道自测。"
+        },
+        {
+          "id": "第 2 章",
+          "title": "用户访谈综合、竞品调研与证据交叉验证",
+          "summary": "洞察打标与幻觉/偏差排查演练、强制附原话出处与反例的访谈综合提示词构建器与 4 道自测。"
+        },
+        {
+          "id": "第 3 章",
+          "title": "快速原型验证、跨部门对齐与决策备忘录",
+          "summary": "方案权衡矩阵与一页纸决策备忘录生成器、跨部门异议应对演练与 4 道自测。"
+        },
+        {
+          "id": "第 4 章",
+          "title": "质量验收标准、常见翻车模式与人工把关清单",
+          "summary": "带事实核验硬门槛的 5 维质量打分器、交付物风险分级检查清单与 4 道自测。"
+        },
+        {
+          "id": "第 5 章",
+          "title": "个人 AI 工作流系统、提效 ROI 测算与落地验收",
+          "summary": "本地保存的每周省时与净 ROI 测算器、可复用工作流卡片库、5 道高管评审问答与 4 道自测。"
+        }
+      ],
+      "audience": [
+        "每周都要写需求文档、做调研综合、推动跨部门决策的产品经理与业务分析师",
+        "需要把零散访谈纪要与反馈整理成清晰结论的设计师、用研和运营同学",
+        "希望用最小工具成本获得高杠杆效率的独立创业者与小团队负责人"
+      ],
+      "exclusions": [
+        "想学后端接口开发、模型微调或工程部署代码的软件工程师",
+        "只想找「一句万能神级提示词躺赢」的速成党或工具名单搬运工",
+        "期望一本离线手册直接替代企业级权限审计系统的团队"
+      ],
+      "store_url": "https://xiaostarfire.com/creators/ai-field-guides/products/pm-ai-workflows-bilingual/",
+      "hub_url": "https://xiaostarfire.com/creators/ai-field-guides/",
+      "html_url": "https://YOUR_DOMAIN_HERE/zh/products/pm-ai-workflows.html",
+      "markdown_url": "https://YOUR_DOMAIN_HERE/zh/products/pm-ai-workflows.md"
+    },
+    {
+      "book_number": 6,
+      "slug": "tiny-studio-automation",
+      "track": "一人/微型工作室专题",
+      "title": "一人/微型工作室 AI 自动化实战手册",
+      "price_early_bird": 29,
+      "price_regular": 49,
+      "currency": "CNY",
+      "billing_type": "one-time",
+      "format": "离线 ZIP（自包含中英双语 HTML5，内置 EN/中文切换与打印导出 PDF）",
+      "archive_name": "Tiny_Studio_Automation_Playbook_Complete_Bilingual.zip",
+      "archive_size_kb": 99,
+      "chapters": [
+        {
+          "id": "第 1 章",
+          "title": "高回报自动化闭环识别与「不该自动化」清单",
+          "summary": "耗时与脆弱性评分矩阵、自建 vs 手动盈亏平衡计算器、Python 3 loop_roi_scorer.py 与 4 道自测。"
+        },
+        {
+          "id": "第 2 章",
+          "title": "单一事实来源、文件卫生与交接契约",
+          "summary": "命名/目录与状态机契约构建器、结构校验模拟器、Python 3 handoff_validator.py 与 4 道自测。"
+        },
+        {
+          "id": "第 3 章",
+          "title": "人工把关门禁、质检清单与安全重试",
+          "summary": "审批门禁与幂等流程模拟、死信队列排查清单、Python 3 idempotent_retry.py 与 4 道自测。"
+        },
+        {
+          "id": "第 4 章",
+          "title": "多渠道分发与品牌语调守卫",
+          "summary": "语调约束检查器、平台合规预检清单、Python 3 voice_linter.py 与 4 道自测。"
+        },
+        {
+          "id": "第 5 章",
+          "title": "工作室运维看板、支出上限与应急手册",
+          "summary": "本地保存的周运维节奏与月度工具支出上限规划器、故障响应手册、5 道独立创始人问答、Python 3 ops_cap_guard.py 与 4 道自测。"
+        }
+      ],
+      "audience": [
+        "希望低成本、稳健自动化日常运营与内容流程的独立创作者、个体创始人、顾问及 1–3 人工作室",
+        "希望保留清晰人工把关门禁、避免过度工程化的精悍小团队"
+      ],
+      "exclusions": [
+        "大型企业 Kubernetes 与复杂底层基础设施运维团队",
+        "寻找批量灌水或全自动垃圾群发模板的读者"
+      ],
+      "store_url": "https://xiaostarfire.com/creators/ai-field-guides/products/tiny-studio-automation-playbook/",
+      "hub_url": "https://xiaostarfire.com/creators/ai-field-guides/",
+      "html_url": "https://YOUR_DOMAIN_HERE/zh/products/tiny-studio-automation.html",
+      "markdown_url": "https://YOUR_DOMAIN_HERE/zh/products/tiny-studio-automation.md"
+    }
+  ]
+}

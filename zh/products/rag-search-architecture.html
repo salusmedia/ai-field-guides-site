@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>企业级 RAG 与搜索架构实战手册（生产落地版） — 中英双语离线版</title>
+  <meta name="description" content="跳过玩具 Demo 与空洞推导，专治表格撕裂、索引过期、召回下滑、引用漂移与跨租户权限越界。 早鸟价 ¥29（常规价 ¥49），一次性买断，纯本地离线运行，内置 EN / 中文切换与打印导出 PDF。">
+  <link rel="canonical" href="https://YOUR_DOMAIN_HERE/zh/products/rag-search-architecture.html">
+  <meta property="og:type" content="product">
+  <meta property="og:title" content="企业级 RAG 与搜索架构实战手册（生产落地版）">
+  <meta property="og:description" content="「工程师三部曲」收官之作。含「何时不用 RAG」决策矩阵、纯本地混合检索融合实验（BM25 + 向量 + RRF）、5 个实测通过单元测试的 Python 3 标准库模块与 20 道分级自测题。">
+  <meta property="og:url" content="https://YOUR_DOMAIN_HERE/zh/products/rag-search-architecture.html">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "企业级 RAG 与搜索架构实战手册（生产落地版）",
+  "description": "「工程师三部曲」收官之作。含「何时不用 RAG」决策矩阵、纯本地混合检索融合实验（BM25 + 向量 + RRF）、5 个实测通过单元测试的 Python 3 标准库模块与 20 道分级自测题。",
+  "sku": "rag-search-architecture",
+  "category": "数字实战手册",
+  "url": "https://YOUR_DOMAIN_HERE/zh/products/rag-search-architecture.html",
+  "offers": {
+    "@type": "Offer",
+    "price": "29.00",
+    "priceCurrency": "CNY",
+    "availability": "https://schema.org/InStock",
+    "url": "https://xiaostarfire.com/creators/ai-field-guides/products/rag/"
+  }
+}
+</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "收到的是什么格式？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "单个即时下载的 ZIP 压缩包（RAG_Search_Architecture_Field_Guide_Complete_Bilingual.zip，约 115 KB），内含 START_HERE.html、第 1–5 章独立中英双语 HTML 文件及 README.txt。支持浏览器「打印 → 另存为 PDF」。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "需要 API Key 或持续订阅吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不需要。所有互动实验与自测题均在本地浏览器 100% 离线运行。小星火平台早鸟价 ¥29（常规价 ¥49），一次性买断永久拥有。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "这本手册不适合谁？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "想从零训练 Embedding 向量模型的读者；尚未掌握基础编程与 Python 语法的零基础初学者。"
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="../index.html">&larr; 返回全部 6 册目录</a>
+      <nav class="nav" aria-label="手册导航">
+        <a href="#chapters">章节目录</a>
+        <a href="#fit">适合人群</a>
+        <a href="#faq">常见问题</a>
+        <a href="rag-search-architecture.md">Markdown 版</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <span class="eyebrow">第 3 册 · 工程师三部曲 · 第 3 册</span>
+      <h1>企业级 RAG 与搜索架构实战手册（生产落地版）</h1>
+      <p class="lead">「工程师三部曲」收官之作。含「何时不用 RAG」决策矩阵、纯本地混合检索融合实验（BM25 + 向量 + RRF）、5 个实测通过单元测试的 Python 3 标准库模块与 20 道分级自测题。</p>
+
+      <div class="price-box">
+        <div>
+          <div class="price-big">¥29 早鸟 <small style="font-size:0.9rem;font-weight:500;color:var(--muted);">常规价 ¥49 · 一次性买断</small></div>
+          <div class="price-sub">即时下载离线 ZIP（RAG_Search_Architecture_Field_Guide_Complete_Bilingual.zip，约 115 KB）· 内置 EN / 中文切换 · 支持打印导出 PDF</div>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://xiaostarfire.com/creators/ai-field-guides/products/rag/" rel="noopener">前往小星火购买</a>
+          <a class="btn btn-secondary" href="rag-search-architecture.md">查看 .md</a>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>核心亮点与价值</h2>
+      <ul>
+        <li>总览页内置「何时不用 RAG」决策矩阵，避免过度设计陷阱</li>
+<li>纯本地实验：分块边界预览、BM25 + 向量 + RRF 融合竞技场、U 型排序模拟、引用核验、多租户 ACL 泄密防御与 Recall@K / MRR 计算器</li>
+<li>5 个通过单元测试的 Python 3 标准库参考模块</li>
+<li>20 道分级自测题 + 5 道硬核系统设计面试问答</li>
+      </ul>
+    </section>
+
+    <section id="chapters">
+      <h2>交付包内容一览（5 章 + 离线总览页）</h2>
+      <ul class="chapter-list">
+        <li class="chapter-item"><strong>第 1 章</strong><h3>文档解析、切块策略与元数据设计</h3><p>表格撕裂与孤立标题复盘、带边界案例的切块/重叠模拟器、structure_aware_chunker.py 与 4 道自测。</p></li>
+<li class="chapter-item"><strong>第 2 章</strong><h3>混合检索：BM25 + 向量 + RRF</h3><p>排序融合竞技场、查询改写演练、hybrid_bm25_rrf.py 评分器与 4 道自测。</p></li>
+<li class="chapter-item"><strong>第 3 章</strong><h3>两阶段精排、上下文打包与延迟控制</h3><p>Top-K 成本与 SLA 实验、中间位置遗忘 U 型排序模拟、context_packer.py 与 4 道自测。</p></li>
+<li class="chapter-item"><strong>第 4 章</strong><h3>引用溯源、事实核验与拒答阈值</h3><p>引用漂移核验器、拒答阈值权衡演练、citation_validator.py 与 4 道自测。</p></li>
+<li class="chapter-item"><strong>第 5 章</strong><h3>数据新鲜度、ACL 权限与 RAG 评测</h3><p>多租户 ACL 泄密防御模拟、Recall@K / MRR 计算器、本地清单、5 道面试问答、rag_eval_metrics.py 与 4 道自测。</p></li>
+      </ul>
+    </section>
+
+    <section id="fit">
+      <h2>诚实适配自查</h2>
+      <div class="fit-grid">
+        <div class="fit-box fit-yes">
+          <h3>适合人群</h3>
+          <ul><li>已经跑通 Demo、正准备把搜索和 RAG 推向真实用户的软件与 AI 应用工程师</li>
+<li>需要排查召回下滑、引用漂移、延迟膨胀或多租户权限边界的技术负责人</li></ul>
+        </div>
+        <div class="fit-box fit-no">
+          <h3>不适合人群</h3>
+          <ul><li>想从零训练 Embedding 向量模型的读者</li>
+<li>尚未掌握基础编程与 Python 语法的零基础初学者</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <h2>购买前常见问题</h2>
+      <div class="faq-item"><h3>收到的是什么格式？</h3><p>单个即时下载的 ZIP 压缩包（RAG_Search_Architecture_Field_Guide_Complete_Bilingual.zip，约 115 KB），内含 START_HERE.html、第 1–5 章独立中英双语 HTML 文件及 README.txt。支持浏览器「打印 → 另存为 PDF」。</p></div>
+<div class="faq-item"><h3>需要 API Key 或持续订阅吗？</h3><p>不需要。所有互动实验与自测题均在本地浏览器 100% 离线运行。小星火平台早鸟价 ¥29（常规价 ¥49），一次性买断永久拥有。</p></div>
+<div class="faq-item"><h3>这本手册不适合谁？</h3><p>想从零训练 Embedding 向量模型的读者；尚未掌握基础编程与 Python 语法的零基础初学者。</p></div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <div class="links">
+      <a href="../index.html">目录首页</a>
+      <a href="https://xiaostarfire.com/creators/ai-field-guides/" rel="noopener">小星火创作者主页</a>
+      <a href="../catalog.json">catalog.json</a>
+      <a href="../llms.txt">llms.txt</a>
+    </div>
+    <div>2026 年末参考版本 —— 制定实际生产预算前请核对各厂商最新公开价目。</div>
+  </footer>
+</body>
+</html>
