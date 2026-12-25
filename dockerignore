@@ -1,6 +1,0 @@
-.git
-.gitignore
-__pycache__
-*.pyc
-DEPLOY_README.md
-.DS_Store
