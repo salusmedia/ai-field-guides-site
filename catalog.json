@@ -1,0 +1,314 @@
+{
+  "series": "AI Engineering & Workflow Field Guides (6-Book Bilingual Series)",
+  "language": "en",
+  "updated_at": "2026-12-24",
+  "count": 6,
+  "products": [
+    {
+      "book_number": 1,
+      "slug": "ai-engineer-30day",
+      "track": "Engineering Trilogy · 1 of 3",
+      "title": "From Software Engineer to AI Application Engineer: 30-Day Field Guide",
+      "price": 29,
+      "currency": "USD",
+      "billing_type": "one-time",
+      "format": "Offline ZIP (self-contained bilingual HTML5 with EN/中文 toggle + Print-to-PDF)",
+      "archive_name": "AI_Engineer_30Day_Field_Guide_Complete_Bilingual.zip",
+      "archive_size_kb": 116,
+      "chapters": [
+        {
+          "id": "Ch 1",
+          "title": "Reliable & Cost-Controlled Model Calls",
+          "summary": "Token and latency budgets, interactive 30-day cost simulator with cache-hit slider, 3-mode failure fallback drills (truncated JSON, enum drift, Markdown fence wrapping), bounded-retry Python 3 wrapper, and 4 interview checks."
+        },
+        {
+          "id": "Ch 2",
+          "title": "Evals & Regression Testing Harness",
+          "summary": "Golden dataset design, deterministic checks vs. LLM-as-a-judge trade-offs, interactive pass/fail scoring gate, prompt-diff regression lab, Python 3 eval runner, and 4 interview checks."
+        },
+        {
+          "id": "Ch 3",
+          "title": "RAG Engineering to Reduce Hallucinations",
+          "summary": "Separating retrieval vs. generation failures, chunk-size and overlap simulator, BM25 vs. dense vs. hybrid comparison lab, citation verifier, Python 3 chunker and BM25 scorer, and 4 interview checks."
+        },
+        {
+          "id": "Ch 4",
+          "title": "Tool Calling, Agents & Production Guardrails",
+          "summary": "Risk-tiered permission policy simulator, indirect prompt-injection defense lab, step-budget and circuit-breaker calculator, Python 3 allowlisted dispatcher with idempotency keys, and 4 interview checks."
+        },
+        {
+          "id": "Ch 5",
+          "title": "Portfolio Project & Interview Defense",
+          "summary": "Persistent 30-day milestone checklist (localStorage), 8-gate launch readiness scorecard, 5 system-design mock interview Q&As with answer frames, Python 3 structured telemetry logger, and 4 interview checks."
+        }
+      ],
+      "audience": [
+        "Backend, full-stack, and systems engineers transitioning into applied AI engineering",
+        "Developers preparing for applied AI technical interviews and system-design rounds",
+        "Pragmatic builders who prefer clean standard-library patterns and offline interactive drills"
+      ],
+      "exclusions": [
+        "Readers looking to derive LLM pre-training or fine-tuning math from scratch",
+        "Complete beginners who have not yet learned basic programming or Python syntax",
+        "Developers seeking heavy third-party framework wrapper tutorials"
+      ],
+      "store_url": "https://whop.com/medai-deepdive/from-software-engineer-to-ai-application-engineer-30-day-field-guide",
+      "html_url": "https://YOUR_DOMAIN_HERE/products/ai-engineer-30day.html",
+      "markdown_url": "https://YOUR_DOMAIN_HERE/products/ai-engineer-30day.md"
+    },
+    {
+      "book_number": 2,
+      "slug": "agent-security-evals",
+      "track": "Engineering Trilogy · 2 of 3",
+      "title": "Production AI Agent Security & Evals: Field Guide",
+      "price": 29,
+      "currency": "USD",
+      "billing_type": "one-time",
+      "format": "Offline ZIP (self-contained bilingual HTML5 with EN/中文 toggle + Print-to-PDF)",
+      "archive_name": "AI_Agent_Security_Evals_Field_Guide_Complete_Bilingual.zip",
+      "archive_size_kb": 105,
+      "chapters": [
+        {
+          "id": "Ch 1",
+          "title": "Threat Modeling & Prompt Injection Defense",
+          "summary": "Indirect injection attack/defense simulator, trust-boundary matrix, Python 3 prompt_boundary.py nonce wrapper, and 4 review checks."
+        },
+        {
+          "id": "Ch 2",
+          "title": "Least-Privilege Tool Execution & Sandboxing",
+          "summary": "Permission-scope and approval-gate simulator, allowlist policy tester (path traversal, SQL, HTTP host), Python 3 safe_tool_dispatcher.py, and 4 review checks."
+        },
+        {
+          "id": "Ch 3",
+          "title": "Deterministic & LLM-as-a-Judge Eval Harnesses",
+          "summary": "Golden dataset and rubric scorer lab, judge-bias and calibration simulator, Python 3 eval_harness.py CI runner, and 4 review checks."
+        },
+        {
+          "id": "Ch 4",
+          "title": "Agent Loops, Runaway Cost & Circuit Breakers",
+          "summary": "30-day step-budget and token-storm simulator, live loop detector and circuit-breaker state machine, Python 3 budget_circuit_breaker.py, and 4 review checks."
+        },
+        {
+          "id": "Ch 5",
+          "title": "CI/CD Red-Teaming, Audit Logs & Launch Readiness",
+          "summary": "Persistent 8-gate pre-launch security scorecard, redacted JSONL audit-log builder lab, 5 tough architecture review Q&As, Python 3 audit_logger.py, and 4 review checks."
+        }
+      ],
+      "audience": [
+        "Working software engineers, AI app developers, and tech leads deploying or reviewing tool-calling agents",
+        "Teams establishing defensive guardrails, CI evaluation harnesses, and audit trails before launch"
+      ],
+      "exclusions": [
+        "Readers looking for offensive pentesting or exploitation techniques",
+        "Model pre-training or RLHF math researchers",
+        "Complete beginners who have not yet learned basic programming syntax"
+      ],
+      "store_url": "https://whop.com/medai-deepdive/production-ai-agent-security-evals-field-guide-5-ch-bilingual",
+      "html_url": "https://YOUR_DOMAIN_HERE/products/agent-security-evals.html",
+      "markdown_url": "https://YOUR_DOMAIN_HERE/products/agent-security-evals.md"
+    },
+    {
+      "book_number": 3,
+      "slug": "rag-search-architecture",
+      "track": "Engineering Trilogy · 3 of 3",
+      "title": "Production RAG & Search Architecture: Field Guide",
+      "price": 29,
+      "currency": "USD",
+      "billing_type": "one-time",
+      "format": "Offline ZIP (self-contained bilingual HTML5 with EN/中文 toggle + Print-to-PDF)",
+      "archive_name": "RAG_Search_Architecture_Field_Guide_Complete_Bilingual.zip",
+      "archive_size_kb": 115,
+      "chapters": [
+        {
+          "id": "Ch 1",
+          "title": "Parsing, Chunking & Metadata",
+          "summary": "Broken-table preview, chunk/overlap boundary lab, Python 3 structure_aware_chunker.py, and 4 graded checks."
+        },
+        {
+          "id": "Ch 2",
+          "title": "Hybrid Retrieval: BM25 + Dense + RRF",
+          "summary": "Rank-fusion arena, query-rewrite drill, Python 3 hybrid_bm25_rrf.py scorer, and 4 graded checks."
+        },
+        {
+          "id": "Ch 3",
+          "title": "Reranking, Context Packing & Latency",
+          "summary": "Top-K cost and SLA lab, U-shaped lost-in-the-middle ordering simulator, Python 3 context_packer.py, and 4 graded checks."
+        },
+        {
+          "id": "Ch 4",
+          "title": "Citations, Grounding & Abstention",
+          "summary": "Citation drift verifier, abstention-threshold drill, Python 3 citation_validator.py, and 4 graded checks."
+        },
+        {
+          "id": "Ch 5",
+          "title": "Freshness, ACL & RAG Evals",
+          "summary": "Multi-tenant ACL leak-defense simulator, Recall@K and MRR calculator, localStorage checklist, 5 interview Q&As, Python 3 rag_eval_metrics.py, and 4 graded checks."
+        }
+      ],
+      "audience": [
+        "Software and AI application engineers shipping RAG or search systems to real users",
+        "Architects debugging recall drops, citation drift, latency bloat, or multi-tenant ACL boundaries"
+      ],
+      "exclusions": [
+        "Readers looking to train embedding models from scratch",
+        "First-time coding beginners without basic Python familiarity"
+      ],
+      "store_url": "https://whop.com/medai-deepdive/production-rag-search-architecture-field-guide-5-ch-bilingual",
+      "html_url": "https://YOUR_DOMAIN_HERE/products/rag-search-architecture.html",
+      "markdown_url": "https://YOUR_DOMAIN_HERE/products/rag-search-architecture.md"
+    },
+    {
+      "book_number": 4,
+      "slug": "ai-cost-control-routing",
+      "track": "Production FinOps Track",
+      "title": "AI Cost Control & Model Routing Kit: Field Guide",
+      "price": 29,
+      "currency": "USD",
+      "billing_type": "one-time",
+      "format": "Offline ZIP (self-contained bilingual HTML5 with EN/中文 toggle + Print-to-PDF)",
+      "archive_name": "AI_Cost_Control_Model_Routing_Kit_Complete_Bilingual.zip",
+      "archive_size_kb": 100,
+      "chapters": [
+        {
+          "id": "Ch 1",
+          "title": "Token Economics, Bill Anatomy & Hidden Multipliers",
+          "summary": "Monthly bill breakdown lab (input, output, reasoning, cached tokens), retry amplification simulator, Python 3 token_cost_calculator.py, and 4 checks."
+        },
+        {
+          "id": "Ch 2",
+          "title": "Tiered Model Routing & Confidence Escalation",
+          "summary": "Task-routing matrix, cost-vs-quality trade-off lab, cascade fallback simulator, Python 3 tiered_model_router.py, and 4 checks."
+        },
+        {
+          "id": "Ch 3",
+          "title": "Prompt Caching, Context Compression & Batch APIs",
+          "summary": "Cache-hit breakeven calculator, context-pruning diff simulator, cache-busting post-mortem, Python 3 cache_prefix_builder.py, and 4 checks."
+        },
+        {
+          "id": "Ch 4",
+          "title": "Budgets, Rate Limits, Fallback Chains & Kill Switches",
+          "summary": "Per-tenant budget and runaway-loop breaker simulator, retry/backoff cost lab, Python 3 cost_guard_breaker.py, and 4 checks."
+        },
+        {
+          "id": "Ch 5",
+          "title": "Unit Economics & FinOps Launch Audit",
+          "summary": "Persistent localStorage margin scorecard, JSONL schema builder, 5 leadership/FinOps review Q&As, Python 3 finops_cost_logger.py, and 4 checks."
+        }
+      ],
+      "audience": [
+        "Engineers, tech leads, and indie founders running LLMs in production whose API bills are creeping up or unpredictable",
+        "Teams setting tenant caps, prompt-caching rules, and model-routing tiers before scaling traffic"
+      ],
+      "exclusions": [
+        "Readers looking for GPU kernel programming or pre-training math",
+        "First-time coding beginners without basic Python familiarity"
+      ],
+      "store_url": "https://whop.com/medai-deepdive/ai-cost-control-model-routing-kit-field-guide-5-ch-bilingual",
+      "html_url": "https://YOUR_DOMAIN_HERE/products/ai-cost-control-routing.html",
+      "markdown_url": "https://YOUR_DOMAIN_HERE/products/ai-cost-control-routing.md",
+      "companion_tool_url": "https://ai-cost-comparator-production.up.railway.app"
+    },
+    {
+      "book_number": 5,
+      "slug": "pm-ai-workflows",
+      "track": "Non-Coder Workplace Track",
+      "title": "AI Workflows for Product Managers & Non-Coders: Field Guide",
+      "price": 29,
+      "currency": "USD",
+      "billing_type": "one-time",
+      "format": "Offline ZIP (self-contained bilingual HTML5 with EN/中文 toggle + Print-to-PDF)",
+      "archive_name": "AI_Workflows_PM_NonCoders_Complete_Bilingual.zip",
+      "archive_size_kb": 98,
+      "chapters": [
+        {
+          "id": "Ch 1",
+          "title": "Framing Problems, Scoping PRDs & Turning Fuzzy Ideas into Specs",
+          "summary": "PRD completeness checker and ambiguity spotter lab, 8-gate readiness checklist, copy-ready spec prompt builder, and 4 checks."
+        },
+        {
+          "id": "Ch 2",
+          "title": "Research Synthesis, User Interviews & Evidence Triangulation",
+          "summary": "Insight-tagging and bias/hallucination simulator, interview synthesis prompt builder enforcing verbatim quotes and counter-evidence, and 4 checks."
+        },
+        {
+          "id": "Ch 3",
+          "title": "Prototyping, Stakeholder Alignment & Decision Memos",
+          "summary": "Weighted trade-off matrix and 1-page executive memo builder, stakeholder objection simulator, and 4 checks."
+        },
+        {
+          "id": "Ch 4",
+          "title": "Quality Rubrics, Failure Modes & Human-in-the-Loop Reviews",
+          "summary": "5-dimension output-grading rubric lab with a hard factual grounding gate, risk-tier triage checklist, and 4 checks."
+        },
+        {
+          "id": "Ch 5",
+          "title": "Personal AI Operating System, ROI Tracking & Launch Kit",
+          "summary": "Persistent weekly time-saved / net ROI calculator (localStorage), reusable workflow card library, 5 tough leadership review Q&As, and 4 checks."
+        }
+      ],
+      "audience": [
+        "Product managers, product ops, and business analysts shipping specs and memos every week",
+        "Designers, researchers, and marketers turning messy notes into clear, verified decisions",
+        "Solo founders and team leads seeking daily leverage without overlapping subscriptions"
+      ],
+      "exclusions": [
+        "Engineers looking for backend API integration code, model fine-tuning, or cloud deployment scripts",
+        "Readers chasing one-line magic-prompt shortcuts or tool hype lists",
+        "Teams expecting automated enterprise governance software inside a static guide"
+      ],
+      "store_url": "https://whop.com/medai-deepdive/ai-workflows-for-product-managers-non-coders-field-guide-5-ch-en",
+      "html_url": "https://YOUR_DOMAIN_HERE/products/pm-ai-workflows.html",
+      "markdown_url": "https://YOUR_DOMAIN_HERE/products/pm-ai-workflows.md"
+    },
+    {
+      "book_number": 6,
+      "slug": "tiny-studio-automation",
+      "track": "Solo Builder & Studio Ops Track",
+      "title": "Tiny-Studio Automation Playbook: Field Guide",
+      "price": 29,
+      "currency": "USD",
+      "billing_type": "one-time",
+      "format": "Offline ZIP (self-contained bilingual HTML5 with EN/中文 toggle + Print-to-PDF)",
+      "archive_name": "Tiny_Studio_Automation_Playbook_Complete_Bilingual.zip",
+      "archive_size_kb": 99,
+      "chapters": [
+        {
+          "id": "Ch 1",
+          "title": "Mapping High-ROI Studio Loops & What Not to Automate",
+          "summary": "Time-vs-fragility scoring matrix, build-vs-manual breakeven calculator, Python 3 loop_roi_scorer.py, and 4 checks."
+        },
+        {
+          "id": "Ch 2",
+          "title": "Single Source of Truth, File Hygiene & Handoff Contracts",
+          "summary": "Naming/folder and state-machine contract builder, schema validator simulator, Python 3 handoff_validator.py, and 4 checks."
+        },
+        {
+          "id": "Ch 3",
+          "title": "Human-in-the-Loop Gates, QA Checklists & Fail-Safe Retries",
+          "summary": "Approval-gate and idempotency flow simulator, dead-letter triage checklist, Python 3 idempotent_retry.py, and 4 checks."
+        },
+        {
+          "id": "Ch 4",
+          "title": "Multi-Channel Distribution Without Losing Quality or Voice",
+          "summary": "Voice-constraint linter, platform-compliance preflight checker, Python 3 voice_linter.py, and 4 checks."
+        },
+        {
+          "id": "Ch 5",
+          "title": "Solo-Studio Ops Dashboard, Cost Caps & Launch Runbook",
+          "summary": "Persistent weekly ops cadence and monthly tool-spend cap planner, incident-response runbook builder, 5 solo-founder Q&As, Python 3 ops_cap_guard.py, and 4 checks."
+        }
+      ],
+      "audience": [
+        "Solo creators, indie founders, consultants, and 1–3 person studios automating repeatable ops",
+        "Small teams looking for reliable, low-cost workflows with clear human approval gates"
+      ],
+      "exclusions": [
+        "Enterprise Kubernetes or large platform-infrastructure engineering teams",
+        "Buyers looking for spammy set-and-forget mass-posting templates"
+      ],
+      "store_url": "https://whop.com/medai-deepdive/tiny-studio-automation-playbook-field-guide-5-ch-bilingual",
+      "html_url": "https://YOUR_DOMAIN_HERE/products/tiny-studio-automation.html",
+      "markdown_url": "https://YOUR_DOMAIN_HERE/products/tiny-studio-automation.md"
+    }
+  ]
+}
