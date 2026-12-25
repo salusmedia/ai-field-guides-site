@@ -3,7 +3,7 @@
 - **Book:** 4 of 6 (Production FinOps Track)
 - **Price:** $29 USD (one-time payment, no subscription)
 - **Format:** Offline ZIP (`AI_Cost_Control_Model_Routing_Kit_Complete_Bilingual.zip`, ~100 KB) — self-contained HTML5 with EN / 中文 toggle + Print-to-PDF (`@media print`)
-- **HTML Page:** https://YOUR_DOMAIN_HERE/products/ai-cost-control-routing.html
+- **HTML Page:** https://ai-field-guides-site-production.up.railway.app/products/ai-cost-control-routing.html
 - **Buy on Whop:** https://whop.com/medai-deepdive/ai-cost-control-model-routing-kit-field-guide-5-ch-bilingual
 - **Companion Live Tool:** [AI Cost Comparator (Live Companion Tool)](https://ai-cost-comparator-production.up.railway.app)
 

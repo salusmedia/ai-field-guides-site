@@ -3,7 +3,7 @@
 - **Book:** 1 of 6 (Engineering Trilogy · 1 of 3)
 - **Price:** $29 USD (one-time payment, no subscription)
 - **Format:** Offline ZIP (`AI_Engineer_30Day_Field_Guide_Complete_Bilingual.zip`, ~116 KB) — self-contained HTML5 with EN / 中文 toggle + Print-to-PDF (`@media print`)
-- **HTML Page:** https://YOUR_DOMAIN_HERE/products/ai-engineer-30day.html
+- **HTML Page:** https://ai-field-guides-site-production.up.railway.app/products/ai-engineer-30day.html
 - **Buy on Whop:** https://whop.com/medai-deepdive/from-software-engineer-to-ai-application-engineer-30-day-field-guide
 
 ## Overview

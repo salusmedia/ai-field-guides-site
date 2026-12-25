@@ -3,7 +3,7 @@
 - **Book:** 5 of 6 (Non-Coder Workplace Track)
 - **Price:** $29 USD (one-time payment, no subscription)
 - **Format:** Offline ZIP (`AI_Workflows_PM_NonCoders_Complete_Bilingual.zip`, ~98 KB) — self-contained HTML5 with EN / 中文 toggle + Print-to-PDF (`@media print`)
-- **HTML Page:** https://YOUR_DOMAIN_HERE/products/pm-ai-workflows.html
+- **HTML Page:** https://ai-field-guides-site-production.up.railway.app/products/pm-ai-workflows.html
 - **Buy on Whop:** https://whop.com/medai-deepdive/ai-workflows-for-product-managers-non-coders-field-guide-5-ch-en
 
 ## Overview

@@ -3,7 +3,7 @@
 - **册次：** 第 2 册 / 共 6 册（工程师三部曲 · 第 2 册）
 - **定价：** 早鸟 ¥29 / 常规价 ¥49（一次性买断，无续费）
 - **交付格式：** 离线 ZIP（`AI_Agent_Security_Evals_Field_Guide_Complete_Bilingual.zip`，约 105 KB），内含独立中英双语 HTML（顶部一键切换 EN / 中文）并支持打印另存为 PDF
-- **详情页：** https://YOUR_DOMAIN_HERE/zh/products/agent-security-evals.html
+- **详情页：** https://ai-field-guides-site-production.up.railway.app/zh/products/agent-security-evals.html
 - **小星火购买链接：** https://xiaostarfire.com/creators/ai-field-guides/products/ai-agent-5/
 - **创作者主页：** https://xiaostarfire.com/creators/ai-field-guides/
 

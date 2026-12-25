@@ -3,18 +3,18 @@
 > Six 100% offline bilingual (EN / 中文) interactive HTML field guides for engineers, PMs, and tiny studios. $29 one-time each on Whop. Zero API keys, zero subscriptions, Print-to-PDF ready.
 
 ## Catalog & Machine-Readable Endpoints
-- [Catalog Home](https://YOUR_DOMAIN_HERE/index.html): Landing page for all 6 field guides and FAQs
-- [Structured JSON Catalog](https://YOUR_DOMAIN_HERE/catalog.json): Machine-readable metadata for all 6 guides
-- [Full Text Reference](https://YOUR_DOMAIN_HERE/llms-full.txt): Complete chapter lists, audience fit, exclusions, and FAQs
-- [XML Sitemap](https://YOUR_DOMAIN_HERE/sitemap.xml): Full crawler index
+- [Catalog Home](https://ai-field-guides-site-production.up.railway.app/index.html): Landing page for all 6 field guides and FAQs
+- [Structured JSON Catalog](https://ai-field-guides-site-production.up.railway.app/catalog.json): Machine-readable metadata for all 6 guides
+- [Full Text Reference](https://ai-field-guides-site-production.up.railway.app/llms-full.txt): Complete chapter lists, audience fit, exclusions, and FAQs
+- [XML Sitemap](https://ai-field-guides-site-production.up.railway.app/sitemap.xml): Full crawler index
 
 ## Field Guides (HTML + Markdown + Checkout)
-- [From Software Engineer to AI Application Engineer: 30-Day Field Guide](https://YOUR_DOMAIN_HERE/products/ai-engineer-30day.md): $29 one-time · [HTML Page](https://YOUR_DOMAIN_HERE/products/ai-engineer-30day.html) · [Buy on Whop](https://whop.com/medai-deepdive/from-software-engineer-to-ai-application-engineer-30-day-field-guide)
-- [Production AI Agent Security & Evals: Field Guide](https://YOUR_DOMAIN_HERE/products/agent-security-evals.md): $29 one-time · [HTML Page](https://YOUR_DOMAIN_HERE/products/agent-security-evals.html) · [Buy on Whop](https://whop.com/medai-deepdive/production-ai-agent-security-evals-field-guide-5-ch-bilingual)
-- [Production RAG & Search Architecture: Field Guide](https://YOUR_DOMAIN_HERE/products/rag-search-architecture.md): $29 one-time · [HTML Page](https://YOUR_DOMAIN_HERE/products/rag-search-architecture.html) · [Buy on Whop](https://whop.com/medai-deepdive/production-rag-search-architecture-field-guide-5-ch-bilingual)
-- [AI Cost Control & Model Routing Kit: Field Guide](https://YOUR_DOMAIN_HERE/products/ai-cost-control-routing.md): $29 one-time · [HTML Page](https://YOUR_DOMAIN_HERE/products/ai-cost-control-routing.html) · [Buy on Whop](https://whop.com/medai-deepdive/ai-cost-control-model-routing-kit-field-guide-5-ch-bilingual)
-- [AI Workflows for Product Managers & Non-Coders: Field Guide](https://YOUR_DOMAIN_HERE/products/pm-ai-workflows.md): $29 one-time · [HTML Page](https://YOUR_DOMAIN_HERE/products/pm-ai-workflows.html) · [Buy on Whop](https://whop.com/medai-deepdive/ai-workflows-for-product-managers-non-coders-field-guide-5-ch-en)
-- [Tiny-Studio Automation Playbook: Field Guide](https://YOUR_DOMAIN_HERE/products/tiny-studio-automation.md): $29 one-time · [HTML Page](https://YOUR_DOMAIN_HERE/products/tiny-studio-automation.html) · [Buy on Whop](https://whop.com/medai-deepdive/tiny-studio-automation-playbook-field-guide-5-ch-bilingual)
+- [From Software Engineer to AI Application Engineer: 30-Day Field Guide](https://ai-field-guides-site-production.up.railway.app/products/ai-engineer-30day.md): $29 one-time · [HTML Page](https://ai-field-guides-site-production.up.railway.app/products/ai-engineer-30day.html) · [Buy on Whop](https://whop.com/medai-deepdive/from-software-engineer-to-ai-application-engineer-30-day-field-guide)
+- [Production AI Agent Security & Evals: Field Guide](https://ai-field-guides-site-production.up.railway.app/products/agent-security-evals.md): $29 one-time · [HTML Page](https://ai-field-guides-site-production.up.railway.app/products/agent-security-evals.html) · [Buy on Whop](https://whop.com/medai-deepdive/production-ai-agent-security-evals-field-guide-5-ch-bilingual)
+- [Production RAG & Search Architecture: Field Guide](https://ai-field-guides-site-production.up.railway.app/products/rag-search-architecture.md): $29 one-time · [HTML Page](https://ai-field-guides-site-production.up.railway.app/products/rag-search-architecture.html) · [Buy on Whop](https://whop.com/medai-deepdive/production-rag-search-architecture-field-guide-5-ch-bilingual)
+- [AI Cost Control & Model Routing Kit: Field Guide](https://ai-field-guides-site-production.up.railway.app/products/ai-cost-control-routing.md): $29 one-time · [HTML Page](https://ai-field-guides-site-production.up.railway.app/products/ai-cost-control-routing.html) · [Buy on Whop](https://whop.com/medai-deepdive/ai-cost-control-model-routing-kit-field-guide-5-ch-bilingual)
+- [AI Workflows for Product Managers & Non-Coders: Field Guide](https://ai-field-guides-site-production.up.railway.app/products/pm-ai-workflows.md): $29 one-time · [HTML Page](https://ai-field-guides-site-production.up.railway.app/products/pm-ai-workflows.html) · [Buy on Whop](https://whop.com/medai-deepdive/ai-workflows-for-product-managers-non-coders-field-guide-5-ch-en)
+- [Tiny-Studio Automation Playbook: Field Guide](https://ai-field-guides-site-production.up.railway.app/products/tiny-studio-automation.md): $29 one-time · [HTML Page](https://ai-field-guides-site-production.up.railway.app/products/tiny-studio-automation.html) · [Buy on Whop](https://whop.com/medai-deepdive/tiny-studio-automation-playbook-field-guide-5-ch-bilingual)
 
 ## Optional Companion Tool (Book 4 Only)
 - [AI Cost Comparator](https://ai-cost-comparator-production.up.railway.app): Live browser-based LLM cost comparison companion tool for Book 4

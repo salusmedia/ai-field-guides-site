@@ -56,8 +56,8 @@
       ],
       "store_url": "https://xiaostarfire.com/creators/ai-field-guides/products/ai-engineer-30day-bilingual/",
       "hub_url": "https://xiaostarfire.com/creators/ai-field-guides/",
-      "html_url": "https://YOUR_DOMAIN_HERE/zh/products/ai-engineer-30day.html",
-      "markdown_url": "https://YOUR_DOMAIN_HERE/zh/products/ai-engineer-30day.md"
+      "html_url": "https://ai-field-guides-site-production.up.railway.app/zh/products/ai-engineer-30day.html",
+      "markdown_url": "https://ai-field-guides-site-production.up.railway.app/zh/products/ai-engineer-30day.md"
     },
     {
       "book_number": 2,
@@ -109,8 +109,8 @@
       ],
       "store_url": "https://xiaostarfire.com/creators/ai-field-guides/products/ai-agent-5/",
       "hub_url": "https://xiaostarfire.com/creators/ai-field-guides/",
-      "html_url": "https://YOUR_DOMAIN_HERE/zh/products/agent-security-evals.html",
-      "markdown_url": "https://YOUR_DOMAIN_HERE/zh/products/agent-security-evals.md"
+      "html_url": "https://ai-field-guides-site-production.up.railway.app/zh/products/agent-security-evals.html",
+      "markdown_url": "https://ai-field-guides-site-production.up.railway.app/zh/products/agent-security-evals.md"
     },
     {
       "book_number": 3,
@@ -161,8 +161,8 @@
       ],
       "store_url": "https://xiaostarfire.com/creators/ai-field-guides/products/rag/",
       "hub_url": "https://xiaostarfire.com/creators/ai-field-guides/",
-      "html_url": "https://YOUR_DOMAIN_HERE/zh/products/rag-search-architecture.html",
-      "markdown_url": "https://YOUR_DOMAIN_HERE/zh/products/rag-search-architecture.md"
+      "html_url": "https://ai-field-guides-site-production.up.railway.app/zh/products/rag-search-architecture.html",
+      "markdown_url": "https://ai-field-guides-site-production.up.railway.app/zh/products/rag-search-architecture.md"
     },
     {
       "book_number": 4,
@@ -213,8 +213,8 @@
       ],
       "store_url": "https://xiaostarfire.com/creators/ai-field-guides/products/ai-5/",
       "hub_url": "https://xiaostarfire.com/creators/ai-field-guides/",
-      "html_url": "https://YOUR_DOMAIN_HERE/zh/products/ai-cost-control-routing.html",
-      "markdown_url": "https://YOUR_DOMAIN_HERE/zh/products/ai-cost-control-routing.md"
+      "html_url": "https://ai-field-guides-site-production.up.railway.app/zh/products/ai-cost-control-routing.html",
+      "markdown_url": "https://ai-field-guides-site-production.up.railway.app/zh/products/ai-cost-control-routing.md"
     },
     {
       "book_number": 5,
@@ -267,8 +267,8 @@
       ],
       "store_url": "https://xiaostarfire.com/creators/ai-field-guides/products/pm-ai-workflows-bilingual/",
       "hub_url": "https://xiaostarfire.com/creators/ai-field-guides/",
-      "html_url": "https://YOUR_DOMAIN_HERE/zh/products/pm-ai-workflows.html",
-      "markdown_url": "https://YOUR_DOMAIN_HERE/zh/products/pm-ai-workflows.md"
+      "html_url": "https://ai-field-guides-site-production.up.railway.app/zh/products/pm-ai-workflows.html",
+      "markdown_url": "https://ai-field-guides-site-production.up.railway.app/zh/products/pm-ai-workflows.md"
     },
     {
       "book_number": 6,
@@ -319,8 +319,8 @@
       ],
       "store_url": "https://xiaostarfire.com/creators/ai-field-guides/products/tiny-studio-automation-playbook/",
       "hub_url": "https://xiaostarfire.com/creators/ai-field-guides/",
-      "html_url": "https://YOUR_DOMAIN_HERE/zh/products/tiny-studio-automation.html",
-      "markdown_url": "https://YOUR_DOMAIN_HERE/zh/products/tiny-studio-automation.md"
+      "html_url": "https://ai-field-guides-site-production.up.railway.app/zh/products/tiny-studio-automation.html",
+      "markdown_url": "https://ai-field-guides-site-production.up.railway.app/zh/products/tiny-studio-automation.md"
     }
   ]
 }

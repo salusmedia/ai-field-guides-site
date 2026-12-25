@@ -1,127 +1,127 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://YOUR_DOMAIN_HERE/index.html</loc>
+    <loc>https://ai-field-guides-site-production.up.railway.app/index.html</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
-    <loc>https://YOUR_DOMAIN_HERE/catalog.json</loc>
+    <loc>https://ai-field-guides-site-production.up.railway.app/catalog.json</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
-    <loc>https://YOUR_DOMAIN_HERE/llms.txt</loc>
+    <loc>https://ai-field-guides-site-production.up.railway.app/llms.txt</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
-    <loc>https://YOUR_DOMAIN_HERE/llms-full.txt</loc>
+    <loc>https://ai-field-guides-site-production.up.railway.app/llms-full.txt</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
-    <loc>https://YOUR_DOMAIN_HERE/zh/index.html</loc>
+    <loc>https://ai-field-guides-site-production.up.railway.app/zh/index.html</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
-    <loc>https://YOUR_DOMAIN_HERE/zh/catalog.json</loc>
+    <loc>https://ai-field-guides-site-production.up.railway.app/zh/catalog.json</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
-    <loc>https://YOUR_DOMAIN_HERE/zh/llms.txt</loc>
+    <loc>https://ai-field-guides-site-production.up.railway.app/zh/llms.txt</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
-    <loc>https://YOUR_DOMAIN_HERE/products/ai-engineer-30day.html</loc>
+    <loc>https://ai-field-guides-site-production.up.railway.app/products/ai-engineer-30day.html</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
-    <loc>https://YOUR_DOMAIN_HERE/products/ai-engineer-30day.md</loc>
+    <loc>https://ai-field-guides-site-production.up.railway.app/products/ai-engineer-30day.md</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
-    <loc>https://YOUR_DOMAIN_HERE/zh/products/ai-engineer-30day.html</loc>
+    <loc>https://ai-field-guides-site-production.up.railway.app/zh/products/ai-engineer-30day.html</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
-    <loc>https://YOUR_DOMAIN_HERE/zh/products/ai-engineer-30day.md</loc>
+    <loc>https://ai-field-guides-site-production.up.railway.app/zh/products/ai-engineer-30day.md</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
-    <loc>https://YOUR_DOMAIN_HERE/products/agent-security-evals.html</loc>
+    <loc>https://ai-field-guides-site-production.up.railway.app/products/agent-security-evals.html</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
-    <loc>https://YOUR_DOMAIN_HERE/products/agent-security-evals.md</loc>
+    <loc>https://ai-field-guides-site-production.up.railway.app/products/agent-security-evals.md</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
-    <loc>https://YOUR_DOMAIN_HERE/zh/products/agent-security-evals.html</loc>
+    <loc>https://ai-field-guides-site-production.up.railway.app/zh/products/agent-security-evals.html</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
-    <loc>https://YOUR_DOMAIN_HERE/zh/products/agent-security-evals.md</loc>
+    <loc>https://ai-field-guides-site-production.up.railway.app/zh/products/agent-security-evals.md</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
-    <loc>https://YOUR_DOMAIN_HERE/products/rag-search-architecture.html</loc>
+    <loc>https://ai-field-guides-site-production.up.railway.app/products/rag-search-architecture.html</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
-    <loc>https://YOUR_DOMAIN_HERE/products/rag-search-architecture.md</loc>
+    <loc>https://ai-field-guides-site-production.up.railway.app/products/rag-search-architecture.md</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
-    <loc>https://YOUR_DOMAIN_HERE/zh/products/rag-search-architecture.html</loc>
+    <loc>https://ai-field-guides-site-production.up.railway.app/zh/products/rag-search-architecture.html</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
-    <loc>https://YOUR_DOMAIN_HERE/zh/products/rag-search-architecture.md</loc>
+    <loc>https://ai-field-guides-site-production.up.railway.app/zh/products/rag-search-architecture.md</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
-    <loc>https://YOUR_DOMAIN_HERE/products/ai-cost-control-routing.html</loc>
+    <loc>https://ai-field-guides-site-production.up.railway.app/products/ai-cost-control-routing.html</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
-    <loc>https://YOUR_DOMAIN_HERE/products/ai-cost-control-routing.md</loc>
+    <loc>https://ai-field-guides-site-production.up.railway.app/products/ai-cost-control-routing.md</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
-    <loc>https://YOUR_DOMAIN_HERE/zh/products/ai-cost-control-routing.html</loc>
+    <loc>https://ai-field-guides-site-production.up.railway.app/zh/products/ai-cost-control-routing.html</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
-    <loc>https://YOUR_DOMAIN_HERE/zh/products/ai-cost-control-routing.md</loc>
+    <loc>https://ai-field-guides-site-production.up.railway.app/zh/products/ai-cost-control-routing.md</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
-    <loc>https://YOUR_DOMAIN_HERE/products/pm-ai-workflows.html</loc>
+    <loc>https://ai-field-guides-site-production.up.railway.app/products/pm-ai-workflows.html</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
-    <loc>https://YOUR_DOMAIN_HERE/products/pm-ai-workflows.md</loc>
+    <loc>https://ai-field-guides-site-production.up.railway.app/products/pm-ai-workflows.md</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
-    <loc>https://YOUR_DOMAIN_HERE/zh/products/pm-ai-workflows.html</loc>
+    <loc>https://ai-field-guides-site-production.up.railway.app/zh/products/pm-ai-workflows.html</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
-    <loc>https://YOUR_DOMAIN_HERE/zh/products/pm-ai-workflows.md</loc>
+    <loc>https://ai-field-guides-site-production.up.railway.app/zh/products/pm-ai-workflows.md</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
-    <loc>https://YOUR_DOMAIN_HERE/products/tiny-studio-automation.html</loc>
+    <loc>https://ai-field-guides-site-production.up.railway.app/products/tiny-studio-automation.html</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
-    <loc>https://YOUR_DOMAIN_HERE/products/tiny-studio-automation.md</loc>
+    <loc>https://ai-field-guides-site-production.up.railway.app/products/tiny-studio-automation.md</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
-    <loc>https://YOUR_DOMAIN_HERE/zh/products/tiny-studio-automation.html</loc>
+    <loc>https://ai-field-guides-site-production.up.railway.app/zh/products/tiny-studio-automation.html</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
   <url>
-    <loc>https://YOUR_DOMAIN_HERE/zh/products/tiny-studio-automation.md</loc>
+    <loc>https://ai-field-guides-site-production.up.railway.app/zh/products/tiny-studio-automation.md</loc>
     <lastmod>2026-12-24</lastmod>
   </url>
 </urlset>

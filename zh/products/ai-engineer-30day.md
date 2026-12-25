@@ -3,7 +3,7 @@
 - **册次：** 第 1 册 / 共 6 册（工程师三部曲 · 第 1 册）
 - **定价：** 早鸟 ¥29 / 常规价 ¥49（一次性买断，无续费）
 - **交付格式：** 离线 ZIP（`AI_Engineer_30Day_Field_Guide_Complete_Bilingual.zip`，约 116 KB），内含独立中英双语 HTML（顶部一键切换 EN / 中文）并支持打印另存为 PDF
-- **详情页：** https://YOUR_DOMAIN_HERE/zh/products/ai-engineer-30day.html
+- **详情页：** https://ai-field-guides-site-production.up.railway.app/zh/products/ai-engineer-30day.html
 - **小星火购买链接：** https://xiaostarfire.com/creators/ai-field-guides/products/ai-engineer-30day-bilingual/
 - **创作者主页：** https://xiaostarfire.com/creators/ai-field-guides/
 

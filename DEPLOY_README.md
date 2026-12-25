@@ -7,7 +7,7 @@ Static, zero-dependency, dual-tree marketing site for the complete 6-book biling
 All canonical links, OpenGraph URLs, `JSON-LD` URLs, `robots.txt`, `sitemap.xml`, `catalog.json`, and `llms.txt` files use the placeholder:
 
 ```
-https://YOUR_DOMAIN_HERE
+https://ai-field-guides-site-production.up.railway.app
 ```
 
 Replace it with your real production domain (no trailing slash) from the unzipped folder root:
@@ -15,7 +15,7 @@ Replace it with your real production domain (no trailing slash) from the unzippe
 ```bash
 # macOS / Linux
 find . -type f \( -name "*.html" -o -name "*.md" -o -name "*.json" -o -name "*.txt" -o -name "*.xml" \) \
-  -exec sed -i 's|https://YOUR_DOMAIN_HERE|https://yourdomain.com|g' {} +
+  -exec sed -i 's|https://ai-field-guides-site-production.up.railway.app|https://yourdomain.com|g' {} +
 ```
 
 (On macOS BSD `sed`, use `sed -i ''` instead of `sed -i`.)
@@ -35,7 +35,7 @@ find . -type f \( -name "*.html" -o -name "*.md" -o -name "*.json" -o -name "*.t
 ### Option B: GitHub Pages
 1. Create a public repo and commit the contents of this folder to `main`.
 2. Go to **Settings -> Pages -> Deploy from a branch** (`main` / `/root`).
-3. If using a project subpath (`username.github.io/repo`), replace `https://YOUR_DOMAIN_HERE` with `https://username.github.io/repo`.
+3. If using a project subpath (`username.github.io/repo`), replace `https://ai-field-guides-site-production.up.railway.app` with `https://username.github.io/repo`.
 
 ### Option C: Railway (Static Site)
 1. Push the folder to GitHub and create a new Railway service from the repo.

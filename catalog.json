@@ -53,8 +53,8 @@
         "Developers seeking heavy third-party framework wrapper tutorials"
       ],
       "store_url": "https://whop.com/medai-deepdive/from-software-engineer-to-ai-application-engineer-30-day-field-guide",
-      "html_url": "https://YOUR_DOMAIN_HERE/products/ai-engineer-30day.html",
-      "markdown_url": "https://YOUR_DOMAIN_HERE/products/ai-engineer-30day.md"
+      "html_url": "https://ai-field-guides-site-production.up.railway.app/products/ai-engineer-30day.html",
+      "markdown_url": "https://ai-field-guides-site-production.up.railway.app/products/ai-engineer-30day.md"
     },
     {
       "book_number": 2,
@@ -104,8 +104,8 @@
         "Complete beginners who have not yet learned basic programming syntax"
       ],
       "store_url": "https://whop.com/medai-deepdive/production-ai-agent-security-evals-field-guide-5-ch-bilingual",
-      "html_url": "https://YOUR_DOMAIN_HERE/products/agent-security-evals.html",
-      "markdown_url": "https://YOUR_DOMAIN_HERE/products/agent-security-evals.md"
+      "html_url": "https://ai-field-guides-site-production.up.railway.app/products/agent-security-evals.html",
+      "markdown_url": "https://ai-field-guides-site-production.up.railway.app/products/agent-security-evals.md"
     },
     {
       "book_number": 3,
@@ -154,8 +154,8 @@
         "First-time coding beginners without basic Python familiarity"
       ],
       "store_url": "https://whop.com/medai-deepdive/production-rag-search-architecture-field-guide-5-ch-bilingual",
-      "html_url": "https://YOUR_DOMAIN_HERE/products/rag-search-architecture.html",
-      "markdown_url": "https://YOUR_DOMAIN_HERE/products/rag-search-architecture.md"
+      "html_url": "https://ai-field-guides-site-production.up.railway.app/products/rag-search-architecture.html",
+      "markdown_url": "https://ai-field-guides-site-production.up.railway.app/products/rag-search-architecture.md"
     },
     {
       "book_number": 4,
@@ -204,8 +204,8 @@
         "First-time coding beginners without basic Python familiarity"
       ],
       "store_url": "https://whop.com/medai-deepdive/ai-cost-control-model-routing-kit-field-guide-5-ch-bilingual",
-      "html_url": "https://YOUR_DOMAIN_HERE/products/ai-cost-control-routing.html",
-      "markdown_url": "https://YOUR_DOMAIN_HERE/products/ai-cost-control-routing.md",
+      "html_url": "https://ai-field-guides-site-production.up.railway.app/products/ai-cost-control-routing.html",
+      "markdown_url": "https://ai-field-guides-site-production.up.railway.app/products/ai-cost-control-routing.md",
       "companion_tool_url": "https://ai-cost-comparator-production.up.railway.app"
     },
     {
@@ -257,8 +257,8 @@
         "Teams expecting automated enterprise governance software inside a static guide"
       ],
       "store_url": "https://whop.com/medai-deepdive/ai-workflows-for-product-managers-non-coders-field-guide-5-ch-en",
-      "html_url": "https://YOUR_DOMAIN_HERE/products/pm-ai-workflows.html",
-      "markdown_url": "https://YOUR_DOMAIN_HERE/products/pm-ai-workflows.md"
+      "html_url": "https://ai-field-guides-site-production.up.railway.app/products/pm-ai-workflows.html",
+      "markdown_url": "https://ai-field-guides-site-production.up.railway.app/products/pm-ai-workflows.md"
     },
     {
       "book_number": 6,
@@ -307,8 +307,8 @@
         "Buyers looking for spammy set-and-forget mass-posting templates"
       ],
       "store_url": "https://whop.com/medai-deepdive/tiny-studio-automation-playbook-field-guide-5-ch-bilingual",
-      "html_url": "https://YOUR_DOMAIN_HERE/products/tiny-studio-automation.html",
-      "markdown_url": "https://YOUR_DOMAIN_HERE/products/tiny-studio-automation.md"
+      "html_url": "https://ai-field-guides-site-production.up.railway.app/products/tiny-studio-automation.html",
+      "markdown_url": "https://ai-field-guides-site-production.up.railway.app/products/tiny-studio-automation.md"
     }
   ]
 }

@@ -3,7 +3,7 @@
 - **Book:** 6 of 6 (Solo Builder & Studio Ops Track)
 - **Price:** $29 USD (one-time payment, no subscription)
 - **Format:** Offline ZIP (`Tiny_Studio_Automation_Playbook_Complete_Bilingual.zip`, ~99 KB) — self-contained HTML5 with EN / 中文 toggle + Print-to-PDF (`@media print`)
-- **HTML Page:** https://YOUR_DOMAIN_HERE/products/tiny-studio-automation.html
+- **HTML Page:** https://ai-field-guides-site-production.up.railway.app/products/tiny-studio-automation.html
 - **Buy on Whop:** https://whop.com/medai-deepdive/tiny-studio-automation-playbook-field-guide-5-ch-bilingual
 
 ## Overview

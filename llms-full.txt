@@ -9,8 +9,8 @@ Setup: Zero API keys, zero cloud accounts, zero credit cards required.
 Track: Engineering Trilogy · 1 of 3
 Price: $29 USD (one-time)
 Archive: AI_Engineer_30Day_Field_Guide_Complete_Bilingual.zip (~116 KB)
-HTML: https://YOUR_DOMAIN_HERE/products/ai-engineer-30day.html
-Markdown: https://YOUR_DOMAIN_HERE/products/ai-engineer-30day.md
+HTML: https://ai-field-guides-site-production.up.railway.app/products/ai-engineer-30day.html
+Markdown: https://ai-field-guides-site-production.up.railway.app/products/ai-engineer-30day.md
 Whop Checkout: https://whop.com/medai-deepdive/from-software-engineer-to-ai-application-engineer-30-day-field-guide
 
 A 100% offline bilingual (EN / 中文) interactive field guide with 5 chapters, 15+ browser-local labs, copy-ready Python 3 standard-library patterns, and 20 graded interview-style self-check questions. Zero API keys, zero setup, no subscription.
@@ -36,8 +36,8 @@ Who This Is NOT For:
 Track: Engineering Trilogy · 2 of 3
 Price: $29 USD (one-time)
 Archive: AI_Agent_Security_Evals_Field_Guide_Complete_Bilingual.zip (~105 KB)
-HTML: https://YOUR_DOMAIN_HERE/products/agent-security-evals.html
-Markdown: https://YOUR_DOMAIN_HERE/products/agent-security-evals.md
+HTML: https://ai-field-guides-site-production.up.railway.app/products/agent-security-evals.html
+Markdown: https://ai-field-guides-site-production.up.railway.app/products/agent-security-evals.md
 Whop Checkout: https://whop.com/medai-deepdive/production-ai-agent-security-evals-field-guide-5-ch-bilingual
 
 A strictly defensive, 100% offline bilingual field guide focused on what actually breaks in production agents: indirect prompt injection, privilege escalation, eval drift, runaway loop bills, and missing audit trails. Includes 5 Python 3 stdlib modules and 20 graded review checks.
@@ -62,8 +62,8 @@ Who This Is NOT For:
 Track: Engineering Trilogy · 3 of 3
 Price: $29 USD (one-time)
 Archive: RAG_Search_Architecture_Field_Guide_Complete_Bilingual.zip (~115 KB)
-HTML: https://YOUR_DOMAIN_HERE/products/rag-search-architecture.html
-Markdown: https://YOUR_DOMAIN_HERE/products/rag-search-architecture.md
+HTML: https://ai-field-guides-site-production.up.railway.app/products/rag-search-architecture.html
+Markdown: https://ai-field-guides-site-production.up.railway.app/products/rag-search-architecture.md
 Whop Checkout: https://whop.com/medai-deepdive/production-rag-search-architecture-field-guide-5-ch-bilingual
 
 Completes the Engineering Trilogy with a clear When-NOT-to-Use-RAG decision matrix, offline hybrid-retrieval labs (BM25 + Dense + RRF), 5 runtime-tested Python 3 stdlib modules, and 20 graded self-check questions.
@@ -87,8 +87,8 @@ Who This Is NOT For:
 Track: Production FinOps Track
 Price: $29 USD (one-time)
 Archive: AI_Cost_Control_Model_Routing_Kit_Complete_Bilingual.zip (~100 KB)
-HTML: https://YOUR_DOMAIN_HERE/products/ai-cost-control-routing.html
-Markdown: https://YOUR_DOMAIN_HERE/products/ai-cost-control-routing.md
+HTML: https://ai-field-guides-site-production.up.railway.app/products/ai-cost-control-routing.html
+Markdown: https://ai-field-guides-site-production.up.railway.app/products/ai-cost-control-routing.md
 Whop Checkout: https://whop.com/medai-deepdive/ai-cost-control-model-routing-kit-field-guide-5-ch-bilingual
 Companion Live Tool: https://ai-cost-comparator-production.up.railway.app
 
@@ -113,8 +113,8 @@ Who This Is NOT For:
 Track: Non-Coder Workplace Track
 Price: $29 USD (one-time)
 Archive: AI_Workflows_PM_NonCoders_Complete_Bilingual.zip (~98 KB)
-HTML: https://YOUR_DOMAIN_HERE/products/pm-ai-workflows.html
-Markdown: https://YOUR_DOMAIN_HERE/products/pm-ai-workflows.md
+HTML: https://ai-field-guides-site-production.up.railway.app/products/pm-ai-workflows.html
+Markdown: https://ai-field-guides-site-production.up.railway.app/products/pm-ai-workflows.md
 Whop Checkout: https://whop.com/medai-deepdive/ai-workflows-for-product-managers-non-coders-field-guide-5-ch-en
 
 10+ offline browser labs, copy-ready prompt frameworks, risk-tiered human-in-the-loop review rubrics, and a persistent weekly time-saved / ROI calculator. Note: this guide requires zero coding and zero API keys.
@@ -140,8 +140,8 @@ Who This Is NOT For:
 Track: Solo Builder & Studio Ops Track
 Price: $29 USD (one-time)
 Archive: Tiny_Studio_Automation_Playbook_Complete_Bilingual.zip (~99 KB)
-HTML: https://YOUR_DOMAIN_HERE/products/tiny-studio-automation.html
-Markdown: https://YOUR_DOMAIN_HERE/products/tiny-studio-automation.md
+HTML: https://ai-field-guides-site-production.up.railway.app/products/tiny-studio-automation.html
+Markdown: https://ai-field-guides-site-production.up.railway.app/products/tiny-studio-automation.md
 Whop Checkout: https://whop.com/medai-deepdive/tiny-studio-automation-playbook-field-guide-5-ch-bilingual
 
 Hands-on offline browser labs plus 5 runtime-tested Python 3 stdlib scripts covering ROI scoring, handoff contracts, idempotent retries, voice-constraint linting, and monthly spend caps.

@@ -3,7 +3,7 @@
 - **Book:** 2 of 6 (Engineering Trilogy · 2 of 3)
 - **Price:** $29 USD (one-time payment, no subscription)
 - **Format:** Offline ZIP (`AI_Agent_Security_Evals_Field_Guide_Complete_Bilingual.zip`, ~105 KB) — self-contained HTML5 with EN / 中文 toggle + Print-to-PDF (`@media print`)
-- **HTML Page:** https://YOUR_DOMAIN_HERE/products/agent-security-evals.html
+- **HTML Page:** https://ai-field-guides-site-production.up.railway.app/products/agent-security-evals.html
 - **Buy on Whop:** https://whop.com/medai-deepdive/production-ai-agent-security-evals-field-guide-5-ch-bilingual
 
 ## Overview
